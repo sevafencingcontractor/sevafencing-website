@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Page Not Found | Seva Fencing Contractor</title>
+<meta name="robots" content="noindex"/>
+<link rel="icon" href="assets/logo/favicon.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          "primary": "#C9A227",
+          "surface": "#0A2540",
+          "surface-dark": "#051A2E",
+          "surface-card": "#1C1F26",
+          "on-surface": "#F4F1EA",
+          "on-surface-variant": "#B8BCC2",
+          "silver": "#D8DADD",
+          "whatsapp": "#25D366"
+        },
+        fontFamily: {
+          "headline": ["Oswald", "sans-serif"],
+          "body": ["Inter", "sans-serif"]
+        },
+        borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px" }
+      }
+    }
+  };
+</script>
+<style>
+  .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+<header class="px-4 sm:px-8 py-5 bg-surface-dark border-b border-white/10">
+  <a href="index.html" class="inline-flex items-center gap-3" aria-label="Seva Fencing Contractor home">
+    <img src="assets/logo/logo-mark.png" alt="Seva Fencing logo" class="h-10 w-auto"/>
+    <span class="font-headline uppercase tracking-wider text-lg text-on-surface">Seva Fencing</span>
+  </a>
+</header>
+
+<main class="flex-1 flex items-center justify-center px-4 py-16">
+  <div class="text-center max-w-xl">
+    <p class="font-headline font-bold text-primary leading-none text-[8rem] sm:text-[11rem] tracking-tight">404</p>
+    <div class="mx-auto my-6 h-1 w-20 bg-primary"></div>
+    <h1 class="font-headline uppercase tracking-wide text-3xl sm:text-4xl text-on-surface">Page Not Found</h1>
+    <p class="mt-4 text-on-surface-variant text-base sm:text-lg">This page took a wrong turn &mdash; the fence must have moved.</p>
+    <div class="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
+      <a href="index.html" class="inline-flex items-center justify-center gap-2 bg-primary text-[#0A2540] font-headline uppercase tracking-wider px-8 py-4 rounded-none hover:brightness-110 transition">
+        <span class="material-symbols-outlined">home</span>
+        Back to Homepage
+      </a>
+      <a href="https://wa.me/917888000266" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 border-2 border-whatsapp text-whatsapp font-headline uppercase tracking-wider px-8 py-4 rounded-none hover:bg-whatsapp hover:text-surface-dark transition">
+        <span class="material-symbols-outlined">chat</span>
+        Ask Us on WhatsApp
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer class="py-6 text-center text-sm text-on-surface-variant bg-surface-dark border-t border-white/10">
+  &copy; <span id="year">2026</span> Seva Fencing Contractor, Dharashiv
+</footer>
+<script src="js/site.js"></script>
+</body>
+</html>

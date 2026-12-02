@@ -1,0 +1,21 @@
+{
+  "name": "Seva Fencing Contractor",
+  "short_name": "Seva Fencing",
+  "description": "All Types of Fencing Work Done with Quality Material in Reasonable Price, In All Over Maharashtra and India.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0A2540",
+  "theme_color": "#0A2540",
+  "icons": [
+    {
+      "src": "assets/logo/favicon.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/logo/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
