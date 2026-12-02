@@ -235,6 +235,61 @@ TOPIC_ADS = {
 }
 
 
+TOPIC_ADS.update({
+    "farm-fencing-subsidy-schemes-india": ("Farm Fencing for Your Land — Anywhere in India",
+        "Barbed wire and chain-link farm fencing with strong posts, installed by our own team. We give a clear written material quotation you can keep for your records.",
+        ["Barbed wire farm fencing", "Chain-link with anti-dig bottom", "Written material quotation"], "agriculture",
+        "Hi Seva Fencing, I need farm fencing and a written quotation."),
+    "fencing-cost-steel-prices-2026": ("Get an Accurate Fencing Quote",
+        "Send your location, running length and fence type — we reply with a clear quote that lists wire gauge, height, coating and post type.",
+        ["Free site measurement", "Itemised material quote", "All fence types"], "request_quote",
+        "Hi Seva Fencing, I want a fencing quote. Location: , Length: ft"),
+    "school-institution-boundary-fencing": ("Boundary Fencing for Schools & Institutions",
+        "Compound wall fencing, chain-link boundaries and controlled-entry gates for schools, colleges, hospitals and temples.",
+        ["Compound wall fencing", "Chain-link boundaries", "Entry & vehicle gates"], "school",
+        "Hi Seva Fencing, I need boundary fencing for a school / institution."),
+    "home-security-fencing-guide": ("Secure Your Home Boundary",
+        "Wall-top concertina or barbed wire, compound wall fencing and strong gates for homes, bungalows and farmhouses.",
+        ["Wall-top concertina wire", "Compound wall fencing", "Strong security gates"], "home",
+        "Hi Seva Fencing, I want to secure my home boundary. Sending photos."),
+})
+
+SERVICE_OPTIONS = ["Chain-Link Fencing", "Concertina & Razor Wire Fencing", "Compound Wall Fencing",
+                   "Agricultural Fencing", "Security Fencing & Gates", "Other"]
+DEFAULT_SERVICE = {
+    "wildlife-crop-protection": "Agricultural Fencing",
+    "solar-plant-fencing": "Chain-Link Fencing",
+    "railway-highway-fencing-lessons": "Chain-Link Fencing",
+    "industrial-site-security-fencing": "Concertina & Razor Wire Fencing",
+    "winter-best-time-to-fence": "Compound Wall Fencing",
+}
+
+
+def lead_form(a):
+    slug = a["slug"]
+    chosen = a.get("service") or DEFAULT_SERVICE.get(slug, "")
+    opts = "".join(f'<option value="{esc(o)}"{" selected" if o == chosen else ""}>{esc(o)}</option>' for o in SERVICE_OPTIONS)
+    inp = "w-full bg-[#051A2E] border border-[#1C2533] focus:border-[#C9A227] focus:outline-none rounded-sm px-4 py-3 text-on-surface placeholder:text-on-surface-variant/60"
+    lab = "block font-headline text-xs uppercase tracking-widest text-on-surface-variant mb-2"
+    return f'''
+<section id="quote" class="not-prose scroll-mt-28 mt-12 bg-[#1C1F26] border-2 border-[#C9A227] rounded-sm overflow-hidden" aria-label="Free quote form">
+<div class="bg-[#C9A227] px-6 py-4 flex items-center gap-3"><span class="material-symbols-outlined text-[#0A2540] text-3xl">request_quote</span><div><div class="font-headline font-bold text-xl uppercase tracking-wide text-[#0A2540] leading-tight">Get a Free Quote in 2 Minutes</div><div class="text-sm text-[#0A2540]/80">Free site visit · No obligation · Reply on WhatsApp</div></div></div>
+<form id="quoteForm" class="p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
+<input type="hidden" name="source" value="{esc(a["title"])}"/>
+<div><label class="{lab}" for="qf-name">Your name *</label><input id="qf-name" name="name" required autocomplete="name" class="{inp}" placeholder="Full name"/></div>
+<div><label class="{lab}" for="qf-phone">Phone / WhatsApp *</label><input id="qf-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" class="{inp}" placeholder="10-digit mobile number"/></div>
+<div><label class="{lab}" for="qf-service">Fencing type</label><select id="qf-service" name="service" class="{inp}">{opts}</select></div>
+<div><label class="{lab}" for="qf-location">Village / city &amp; district</label><input id="qf-location" name="location" class="{inp}" placeholder="e.g. Tuljapur, Dharashiv"/></div>
+<div><label class="{lab}" for="qf-length">Approx. length (feet)</label><input id="qf-length" name="length" inputmode="numeric" class="{inp}" placeholder="e.g. 500"/></div>
+<div><label class="{lab}" for="qf-message">Anything else?</label><input id="qf-message" name="message" class="{inp}" placeholder="Height, gate needed, site details…"/></div>
+<div class="sm:col-span-2 flex flex-col sm:flex-row sm:items-center gap-4">
+<button type="submit" class="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white hover:bg-[#20ba59] font-headline font-bold text-base tracking-wider uppercase px-7 py-4 rounded-sm transition-colors shadow-lg"><span class="material-symbols-outlined">send</span>Send on WhatsApp</button>
+<p class="text-xs text-on-surface-variant leading-relaxed">Your details open in WhatsApp as a message to Ajit V. Pawar — nothing is stored on this website. Prefer to talk? <a class="text-primary underline" href="tel:{PHONE_TEL}">Call +91 78880 00266</a></p>
+</div>
+</form>
+</section>'''
+
+
 def wa_link(text):
     return f"https://wa.me/{WA}?text=" + urllib.parse.quote(text, safe="")
 
@@ -255,6 +310,7 @@ def topic_ad(slug):
 <a class="inline-flex items-center justify-center gap-2 bg-[#C9A227] text-[#0A2540] hover:bg-[#E0A83A] font-headline font-bold text-sm tracking-wider uppercase px-5 py-3 rounded-sm transition-colors" href="tel:{PHONE_TEL}"><span class="material-symbols-outlined text-lg">call</span>Call Ajit: +91 78880 00266</a>
 <a class="inline-flex items-center justify-center gap-2 bg-[#25D366] text-white hover:bg-[#20ba59] font-headline font-bold text-sm tracking-wider uppercase px-5 py-3 rounded-sm transition-colors" href="{esc(wa_link(wa_text))}" target="_blank" rel="noopener noreferrer"><span class="material-symbols-outlined text-lg">chat</span>Get Quote on WhatsApp</a>
 </div>
+<a href="#quote" class="inline-flex items-center gap-1 mt-4 text-sm font-semibold text-primary hover:text-primary-hover">Or fill the 2-minute quote form<span class="material-symbols-outlined text-[18px]">arrow_downward</span></a>
 </div>
 </div>
 </aside>'''
@@ -422,6 +478,7 @@ def render(a, others, img, shell):
 <article class="text-base sm:text-[17px]">
 {body_with_ads(slug, md_to_html(a["body"]))}
 </article>
+{lead_form(a)}
 <!-- SOURCES -->
 <aside class="mt-12 bg-surface-card border border-surface-border border-l-4 border-l-primary rounded-sm p-6 sm:p-8">
 <h2 class="font-headline font-bold text-xl uppercase tracking-wide text-on-surface mb-4 flex items-center gap-2"><span class="material-symbols-outlined text-primary">article</span>Sources</h2>

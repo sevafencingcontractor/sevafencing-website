@@ -63,6 +63,7 @@ document.addEventListener("DOMContentLoaded", function () {
       if (val("location")) lines.push("Location: " + val("location"));
       if (val("length")) lines.push("Approx. length: " + val("length") + " ft");
       if (val("message")) lines.push("Details: " + val("message"));
+      if (val("source")) lines.push("Seen on: " + val("source"));
 
       var url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(lines.join("\n"));
       window.open(url, "_blank", "noopener,noreferrer");
