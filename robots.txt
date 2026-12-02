@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sevafencing.in/sitemap.xml
+Sitemap: https://sevafencingcontractor.github.io/sevafencing-website/sitemap.xml

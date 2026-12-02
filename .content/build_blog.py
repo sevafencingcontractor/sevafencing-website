@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / ".content" / "blog"
 OUT = ROOT / "blog"
-SITE = "https://sevafencing.in"
+SITE = "https://sevafencingcontractor.github.io/sevafencing-website"
 PHONE_TEL = "+917888000266"
 WA = "917888000266"
 
