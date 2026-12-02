@@ -64,6 +64,6 @@ Every site is different, but most good plans have these layers:
 
 ## Get a free site visit
 
-Seva Fencing Contractor, based on Main Road, Dharashiv, installs security fencing, concertina and razor wire, compound wall toppings and gates for factories, warehouses and construction sites across Maharashtra and beyond. We will visit your site, check the boundary and give you a clear quote at no cost.
+Seva Fencing Contractor, based on the Tuljapur–Osmanabad Highway (Bavi Ashramshala), Dharashiv, installs security fencing, concertina and razor wire, compound wall toppings and gates for factories, warehouses and construction sites across Maharashtra and beyond. We will visit your site, check the boundary and give you a clear quote at no cost.
 
 **Call or WhatsApp Ajit V. Pawar: +91 78880 00266** (or Sagar V. Pawar: +91 96736 74447).

@@ -64,7 +64,7 @@ For most farms, chain-link with buried edges and barbed wire on top, plus a sola
 
 ## Get a free site visit
 
-Seva Fencing Contractor, Main Road, Dharashiv, installs chain-link, barbed wire, concertina, compound walls and farm gates for farms across Dharashiv and all over Maharashtra. We will visit your land, look at the animal pressure and give you a free, no-obligation quote.
+Seva Fencing Contractor, Tuljapur–Osmanabad Highway, Dharashiv, installs chain-link, barbed wire, concertina, compound walls and farm gates for farms across Dharashiv and all over Maharashtra. We will visit your land, look at the animal pressure and give you a free, no-obligation quote.
 
 **Call or WhatsApp Ajit V. Pawar: +91 78880 00266**
 (or Sagar V. Pawar: +91 96736 74447)

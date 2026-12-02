@@ -289,7 +289,7 @@ def sidebar_ad(slug):
 <div class="border-t border-[#1C2533] pt-4 space-y-1 text-sm">
 <div class="text-on-surface"><span class="text-on-surface-variant">Ajit V. Pawar:</span> <a class="text-primary font-semibold" href="tel:+917888000266">+91 78880 00266</a></div>
 <div class="text-on-surface"><span class="text-on-surface-variant">Sagar V. Pawar:</span> <a class="text-primary" href="tel:+919673674447">+91 96736 74447</a></div>
-<div class="text-on-surface-variant text-xs pt-1">Main Road, Dharashiv 413501</div>
+<div class="text-on-surface-variant text-xs pt-1">Bavi Ashramshala, Tuljapur–Osmanabad Highway, Dharashiv 413501</div>
 </div>
 </div>
 </aside>'''

@@ -64,6 +64,6 @@ Many owners combine them: a compound wall along the road frontage and chain-link
 
 ## Get a free site visit
 
-Seva Fencing Contractor, on Main Road, Dharashiv, installs boundary fencing for farms, roadside plots, factories and homes across Maharashtra: chain-link, barbed wire, concertina wire, compound walls and gates. We will visit your site, measure the boundary and give you a free, no-obligation quote.
+Seva Fencing Contractor, on the Tuljapur–Osmanabad Highway (Bavi Ashramshala), Dharashiv, installs boundary fencing for farms, roadside plots, factories and homes across Maharashtra: chain-link, barbed wire, concertina wire, compound walls and gates. We will visit your site, measure the boundary and give you a free, no-obligation quote.
 
 **Call or WhatsApp Ajit V. Pawar at +91 78880 00266** (or Sagar V. Pawar at +91 96736 74447) to book your free site visit today.

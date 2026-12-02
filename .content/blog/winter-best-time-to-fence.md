@@ -60,4 +60,4 @@ What does this mean for you? A fence is not a legal document, but a clearly mark
 
 ## Get a free site visit
 
-Seva Fencing Contractor on Main Road, Dharashiv installs boundary fencing, agricultural fencing, chain-link, concertina wire, compound wall fencing and gates across Maharashtra. Book a **free site visit and quote** this winter. Call or WhatsApp **Ajit V. Pawar at +91 78880 00266**, or Sagar V. Pawar at +91 96736 74447.
+Seva Fencing Contractor on the Tuljapur–Osmanabad Highway (Bavi Ashramshala), Dharashiv installs boundary fencing, agricultural fencing, chain-link, concertina wire, compound wall fencing and gates across Maharashtra. Book a **free site visit and quote** this winter. Call or WhatsApp **Ajit V. Pawar at +91 78880 00266**, or Sagar V. Pawar at +91 96736 74447.

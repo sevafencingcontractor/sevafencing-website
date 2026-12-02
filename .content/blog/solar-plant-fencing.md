@@ -64,6 +64,6 @@ Every site is different. These are general good-practice points. The developer's
 
 ## Get a free site visit
 
-Seva Fencing Contractor is on Main Road, Dharashiv. We install chain-link, barbed wire, concertina wire and security fencing, plus gates suitable for solar sites, across Maharashtra and beyond. Landowners, developers and EPC contractors can ask for a free site visit and quotation.
+Seva Fencing Contractor is on the Tuljapur–Osmanabad Highway (Bavi Ashramshala), Dharashiv. We install chain-link, barbed wire, concertina wire and security fencing, plus gates suitable for solar sites, across Maharashtra and beyond. Landowners, developers and EPC contractors can ask for a free site visit and quotation.
 
 **Call or WhatsApp Ajit V. Pawar: +91 78880 00266** (or Sagar V. Pawar: +91 96736 74447).
