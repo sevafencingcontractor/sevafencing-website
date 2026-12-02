@@ -29,7 +29,7 @@ This is a **plain static website** — no database, no build step, no server sof
 
 ## Before you go live, please check
 
-- **Social links:** The Facebook/Instagram/YouTube links in the page footers are placeholders (`#`). Swap in your real page links once you have them.
+- **Social links:** Facebook, Instagram and YouTube buttons link to the official Seva Fencing pages.
 - **Domain name:** The site is set up for **sevafencing.in** (see the `CNAME` file). It is hosted free on GitHub Pages; after any change, commit and push to the `main` branch and the live site updates within a minute or two.
 - **Photos:** Gallery and hero images are AI-generated placeholders from Stitch — swap in real project photos when available.
 
